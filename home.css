@@ -1,0 +1,30 @@
+:root{
+    --matcha-sekunder:#618528;
+    --matcha-utama:#69BF64;
+}
+*{
+    margin:0;
+    padding:0;
+    outline:none;
+    border:none;
+    text-decoration:none;
+}
+body{
+    font-family:poppins,sans-serif;
+}
+.judul{
+    color:var(--matcha-utama);
+    font-weight:700px;
+    font-size:41px;
+}
+.utama{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    font-size:20px;
+}
+.atas{
+    display:flex;
+    justify-content:center;
+    
+}
