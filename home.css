@@ -98,7 +98,7 @@ body {
   margin-left: auto;
 }
 .tengah {
-  margin-left:10vh;
+  margin-left: 10vh;
   padding-top: 25vh;
 }
 .hutan {
@@ -117,7 +117,10 @@ body {
   margin-top: 10vh;
   font-size: 10vh;
   color: rgb(51, 218, 51);
-  font-family: Reggae One, Yuji Syuku, atau Shojumaru;
+  font-family:
+    Reggae One,
+    Yuji Syuku,
+    atau Shojumaru;
 }
 .awal {
   color: rgb(219, 38, 38);
@@ -138,20 +141,37 @@ body {
 }
 .nanya {
   display: flex;
-  gap: 15vh;
+  gap: 13vh;
   margin-top: 10vh;
-  color:rgb(214, 200, 200);
+  color: rgb(214, 200, 200);
+  align-items: center;
+  font-family: poppins;
 }
 .animalia {
-  font-size:4vh;
+  font-size: 4vh;
   background-color: #0c6329;
-  padding:6px 5px;
-  border-radius:8px;
+  padding: 6px 5px;
+  border-radius: 8px;
 }
-.kodok{
-  font-size:4vh;
+.animalia:hover {
+  transform: translatey(-2px);
+  background-color: rgb(20, 146, 20);
+}
+.animalia:active {
+  transform: translateY(2px) scale(0.95);
+}
+.kodok {
+  font-size: 4vh;
   background-color: transparent;
-  padding:5px 6px;
+  padding: 5px 6px;
   border: 2px solid white;
-  border-radius:8px;
+  border-radius: 8px;
+}
+.kodok:hover{
+    background-color: rgb(197, 183, 183);
+    color: rgb(29, 167, 29);
+    transform: translatey(-2px);
+}
+.kodok:active{
+    transform: translatey(2px) scale(0.95);
 }
