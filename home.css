@@ -1,30 +1,157 @@
-:root{
-    --matcha-sekunder:#618528;
-    --matcha-utama:#69BF64;
+* {
+  box-sizing: border-box;
 }
-*{
-    margin:0;
-    padding:0;
-    outline:none;
-    border:none;
-    text-decoration:none;
+
+body {
+  margin: 0;
+  font-family: poppins, sans-serif;
+  background-color: rgb(18, 70, 18);
+  background-image: radial-gradient(
+    circle at 75% 55%,
+    #255c37 0%,
+    #0e3b24 35%,
+    #072617 75%
+  );
+  min-height: 100vh;
 }
-body{
-    font-family:poppins,sans-serif;
+.atas {
+  background-color: rgb(30, 46, 11);
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 15px;
+  margin: 0;
+  padding: 10px 20px;
+  border-bottom: ridge;
+  border-width: 5px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  left: 0;
+  z-index: 1000;
 }
-.judul{
-    color:var(--matcha-utama);
-    font-weight:700px;
-    font-size:41px;
+.bakteri {
+  color: #fffdf5;
 }
-.utama{
-    display:flex;
-    align-items:center;
-    gap:20px;
-    font-size:20px;
+.virus {
+  color: rgb(58, 179, 58);
 }
-.atas{
-    display:flex;
-    justify-content:center;
-    
+.hewan {
+  border-radius: 20px;
+  outline: none;
+  width: 65vh;
+  height: 5vh;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgb(41, 38, 38);
+  border: none;
+  padding: 10px;
+}
+.hewan:hover {
+  filter: brightness(80%);
+  transition: 0.3s ease;
+}
+.tumbuhan {
+  border: 2px solid rgb(248, 234, 234);
+  padding: 5px 15px;
+  border-radius: 8px;
+  margin: 0;
+  color: rgb(195, 212, 116);
+  cursor: pointer;
+}
+.tumbuhan:hover {
+  filter: brightness(80%);
+  transition: 0.3s ease;
+}
+.jamur {
+  color: #ffff;
+  padding: 5px 15px;
+  border: none;
+  margin: 2px;
+  background-color: rgb(30, 46, 11);
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  white-space: nowrap;
+  border: 2px solid rgb(248, 234, 234);
+  cursor: pointer;
+  transition:
+    transform 0.1s ease,
+    background-color 0.2s ease;
+}
+.jamur:hover {
+  background-color: rgb(246, 248, 246);
+  color: rgb(28, 141, 28);
+  border-bottom: 1px solid #948d8d;
+  border-left: 2px solid #888585;
+  transform: translatey(-2px);
+}
+.jamur:active {
+  transform: translateY(2px) scale(0.95);
+}
+
+.kanan {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-left: auto;
+}
+.tengah {
+  margin-left:10vh;
+  padding-top: 25vh;
+}
+.hutan {
+  font-family: poppins;
+  color: rgb(145, 224, 145);
+  font-size: 3vh;
+  justify-content: center;
+  border: 5px solid rgb(31, 104, 41);
+  border-radius: 10vh;
+  border-width: 2px;
+  padding: 5px 8px;
+  outline: none;
+  width: fit-content;
+}
+.padang {
+  margin-top: 10vh;
+  font-size: 10vh;
+  color: rgb(51, 218, 51);
+  font-family: Reggae One, Yuji Syuku, atau Shojumaru;
+}
+.awal {
+  color: rgb(219, 38, 38);
+}
+.apa {
+  color: rgb(233, 193, 193);
+}
+.divisi {
+  color: rgb(180, 175, 175);
+  margin-top: 3vh;
+  font-family:
+    Plus Jakarta Sans,
+    Nunito,
+    Quicksand;
+  max-width: 50ch;
+  line-height: 1.3;
+  font-size: 3vh;
+}
+.nanya {
+  display: flex;
+  gap: 15vh;
+  margin-top: 10vh;
+  color:rgb(214, 200, 200);
+}
+.animalia {
+  font-size:4vh;
+  background-color: #0c6329;
+  padding:6px 5px;
+  border-radius:8px;
+}
+.kodok{
+  font-size:4vh;
+  background-color: transparent;
+  padding:5px 6px;
+  border: 2px solid white;
+  border-radius:8px;
 }
