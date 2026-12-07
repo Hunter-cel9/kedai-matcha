@@ -7,16 +7,9 @@ body {
   font-family:
     Reggae One,
     Yuji Syuku,
-    atau Shojumaru;
-  background-color: rgb(18, 70, 18);
-  background-image: radial-gradient(
-    circle at 75% 55%,
-    #255c37 0%,
-    #0e3b24 35%,
-    #072617 75%
-  );
+    Shojumaru;
+  background-color: rgb(241, 245, 241);
   min-height: 100vh;
-  
 }
 .atas {
   background-color: rgb(30, 46, 11);
@@ -24,9 +17,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px 15px;
+  gap: 15px 15px;
   margin: 0;
-  padding: 10px 
+  padding: 10px;
   border-bottom: ridge;
   border-width: 5px;
   position: fixed;
@@ -34,7 +27,6 @@ body {
   width: 100%;
   left: 0;
   z-index: 1000;
-  
 }
 .bakteri {
   color: #fffdf5;
@@ -63,8 +55,7 @@ body {
   margin: 0;
   color: rgb(247, 248, 244);
   cursor: pointer;
-  transition: transform 0.1s ease;
-  background-color: 0.2s ease;
+  transition: all 0,2 ease; 
 }
 .tumbuhan:hover {
   background-color: white;
@@ -108,11 +99,19 @@ body {
   gap: 8px;
   justify-content: flex-end;
   margin-left: auto;
-  background-color:;
 }
 .tengah {
-  margin-left: 10vh;
+  padding-left: 10vh;
   padding-top: 25vh;
+  padding-right: 10vh;
+  padding-bottom: 22vh;
+  background-color: rgb(18, 70, 18);
+  background-image: radial-gradient(
+    circle at 75% 55%,
+    #255c37 0%,
+    #0e3b24 35%,
+    #072617 75%
+  );
 }
 .hutan {
   font-family: poppins;
@@ -133,7 +132,7 @@ body {
   font-family:
     Reggae One,
     Yuji Syuku,
-    atau Shojumaru;
+    Shojumaru;
 }
 .awal {
   color: rgb(219, 38, 38);
@@ -190,6 +189,37 @@ body {
 .kodok:active {
   transform: translatey(2px) scale(0.95);
 }
-.bawah{
-  margin-top: 40vh;
+.tentang {
+  color: rgb(197, 99, 99);
+  margin-bottom: 1vh;
+}
+.kocak {
+  margin-top: 20vh;
+  color: rgba(34, 95, 10, 0.932);
+  font-size: 3vh;
+  background-color: rgb(235, 243, 235);
+}
+.bawah {
+  background-color: rgb(193, 236, 190);
+  width:fit-content;
+  border-radius:8px;
+  padding: 3px 2px;
+  margin-left: 10vh;
+}
+.teman{
+  margin-left: 10vh;
+  font-size:8vh;
+  margin-top:2vh;
+  color: rgb(8, 49, 8);
+  max-width: 50%;
+}
+.benda{
+  background-color: white;
+  width: 100vh;
+  
+}
+.isi-bawah{
+  margin-left: 10vh;
+  font-size:3vh;
+  max-width: 50%;
 }
