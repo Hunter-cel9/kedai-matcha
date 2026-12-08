@@ -55,7 +55,9 @@ body {
   margin: 0;
   color: rgb(247, 248, 244);
   cursor: pointer;
-  transition: all 0,2 ease; 
+  transition:
+    all 0,
+    2 ease;
 }
 .tumbuhan:hover {
   background-color: white;
@@ -156,7 +158,6 @@ body {
   gap: 13vh;
   margin-top: 10vh;
   color: rgb(214, 200, 200);
-  align-items: center;
   font-family: poppins;
 }
 .animalia {
@@ -182,7 +183,7 @@ body {
   cursor: pointer;
 }
 .kodok:hover {
-  background-color: rgb(197, 183, 183);
+  background-color: rgb(228, 220, 220);
   color: rgb(29, 167, 29);
   transform: translatey(-2px);
 }
@@ -201,25 +202,48 @@ body {
 }
 .bawah {
   background-color: rgb(193, 236, 190);
-  width:fit-content;
-  border-radius:8px;
+  width: fit-content;
+  border-radius: 8px;
   padding: 3px 2px;
   margin-left: 10vh;
 }
-.teman{
+.teman {
   margin-left: 10vh;
-  font-size:8vh;
-  margin-top:2vh;
+  font-size: 8vh;
+  margin-top: 2vh;
   color: rgb(8, 49, 8);
   max-width: 50%;
+  font-family:caveat,sans-serif;
 }
-.benda{
+.benda {
   background-color: white;
   width: 100vh;
-  
 }
-.isi-bawah{
+.isi-bawah {
   margin-left: 10vh;
-  font-size:3vh;
+  font-size: 3vh;
   max-width: 50%;
+}
+.isi-tengah{
+  margin-left: 10vh;
+  max-width: 50%;
+  margin-top: 10vh;
+  margin-bottom: 10vh;
+}
+.header{
+  margin-bottom: 2vh;
+  color: rgba(34, 95, 10, 0.932);
+  background-color: rgb(193, 236, 190);
+  border-radius: 8px;
+  width:fit-content;
+  padding: 3px;
+  font-size: 3vh;
+}
+.jak{
+  font-size:3vh;
+  background-color: rgb(226, 236, 238);
+  border: 2px solid rgb(184, 179, 179);
+  border-radius: 10px;
+  padding: 5px;
+  border-style:dashed;
 }
