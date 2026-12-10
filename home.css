@@ -1,3 +1,5 @@
+/* codingan utama start */
+
 * {
   box-sizing: border-box;
 }
@@ -28,12 +30,29 @@ body {
   left: 0;
   z-index: 1000;
 }
+
+/* codingan utama end */
+
+/* navbar start */
+/* nama brand start */
+
 .bakteri {
   color: #fffdf5;
 }
 .virus {
   color: rgb(58, 179, 58);
 }
+
+/* nama brand end */
+
+#penasaran {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* kolom pencarian start */
+
 .hewan {
   border-radius: 20px;
   outline: none;
@@ -42,35 +61,38 @@ body {
   cursor: pointer;
   box-shadow: 0 6px 16px rgb(41, 38, 38);
   border: none;
-  padding: 10px;
+  padding: 10px 45px 10px 10px;
+  background-color: rgb(20, 73, 20);
+  color: rgb(218, 240, 220);
 }
 .hewan:hover {
   filter: brightness(90%);
   transition: 0.3s ease;
 }
-.pencarian{
-  
+
+.hewan::placeholder {
+  color: rgb(124, 185, 124);
+  opacity: 1;
 }
 
-.tumbuhan {
-  background-color: rgb(29, 141, 29);
-  padding: 5px 15px;
-  border-radius: 8px;
-  margin: 0;
-  color: rgb(247, 248, 244);
-  cursor: pointer;
-  transition:
-    all 0,
-    2 ease;
+/* kolom pencarian end */
+
+/* feather start */
+
+#we {
+  position: absolute;
+  right: 15px;
+  color: white;
+  display: flex;
 }
-.tumbuhan:hover {
-  background-color: white;
-  color: rgb(31, 104, 41);
-  transform: translatey(-2px);
+
+#we svg {
+  width: 3vh;
 }
-.tumbuhan:active {
-  transform: translatey(-2px) scale(0.95);
-}
+
+/* feather end */
+
+/* tombol "beli matcha" start */
 
 .jamur {
   color: #ffff;
@@ -99,6 +121,10 @@ body {
   transform: translateY(2px) scale(0.95);
 }
 
+/* tombol "beli matcha end"  */
+
+/* codingan kanan start */
+
 .kanan {
   display: flex;
   align-items: center;
@@ -106,6 +132,38 @@ body {
   justify-content: flex-end;
   margin-left: auto;
 }
+
+/* codingan kanan end */
+
+/* tombol tombol disebelah kanan start */
+
+.tumbuhan {
+  background-color: rgb(29, 141, 29);
+  padding: 5px 15px;
+  border-radius: 8px;
+  margin: 0;
+  color: rgb(247, 248, 244);
+  cursor: pointer;
+  transition:
+    all 0,
+    2 ease;
+}
+.tumbuhan:hover {
+  background-color: white;
+  color: rgb(31, 104, 41);
+  transform: translatey(-2px);
+}
+.tumbuhan:active {
+  transform: translatey(-2px) scale(0.95);
+}
+
+/* tombol tombol disebelah kanan end */
+/* navbar end  */
+
+/* kode "isi 1" start */
+
+/* kode "tengah" start */
+
 .tengah {
   padding-left: 10vh;
   padding-top: 20vh;
@@ -120,6 +178,11 @@ body {
   );
   border-bottom: dashed 2px rgb(255, 255, 255);
 }
+
+/* kode "tengah" end */
+
+/* subjudul start */
+
 .hutan {
   font-family: poppins;
   color: rgb(145, 224, 145);
@@ -132,6 +195,11 @@ body {
   outline: none;
   width: fit-content;
 }
+
+/* subjudul end */
+
+/* judul "isi 1" start */
+
 .padang {
   margin-top: 10vh;
   font-size: 10vh;
@@ -147,6 +215,15 @@ body {
 .apa {
   color: rgb(233, 193, 193);
 }
+.match {
+  color: green;
+  font-style: italic;
+}
+
+/* judul "isi 1" end */
+
+/* tulisan "isi 1" start */
+
 .divisi {
   color: rgb(180, 175, 175);
   margin-top: 3vh;
@@ -158,6 +235,11 @@ body {
   line-height: 1.3;
   font-size: 3vh;
 }
+
+/* tulisan "isi 1" end */
+
+/* tombol tombol "isi 1" start */
+
 .nanya {
   display: flex;
   gap: 13vh;
@@ -165,21 +247,29 @@ body {
   color: rgb(214, 200, 200);
   font-family: poppins;
 }
-.animalia {
+
+/* tombol "BELI MATCHA" start */
+
+#animalia {
   font-size: 4vh;
   background-color: #0c6329;
   padding: 6px 5px;
   border-radius: 8px;
   cursor: pointer;
 }
-.animalia:hover {
+#animalia:hover {
   transform: translatey(-2px);
   background-color: rgb(20, 146, 20);
 }
-.animalia:active {
+#animalia:active {
   transform: translateY(2px) scale(0.95);
 }
-.kodok {
+
+/* tombol "BELI MATCHA" end */
+
+/* tombol "TEMUKAN MATCHA" start */
+
+#kodok {
   font-size: 4vh;
   background-color: transparent;
   padding: 5px 6px;
@@ -187,24 +277,50 @@ body {
   border-radius: 8px;
   cursor: pointer;
 }
-.kodok:hover {
+#kodok:hover {
   background-color: rgb(228, 220, 220);
   color: rgb(29, 167, 29);
   transform: translatey(-2px);
 }
-.kodok:active {
+#kodok:active {
   transform: translatey(2px) scale(0.95);
 }
+
+/* tombol "TEMUKAN MATCHA" end */
+
+/* tombol tombol "isi 1" emd*/
+/* kode "isi 1" end*/
+
+/* kode unik start */
 .tentang {
   color: rgb(197, 99, 99);
   margin-bottom: 1vh;
 }
+/* kode unik end */
+
+/*kode "isi 2" start */
+
+/* kode border "kelas 1" start */
+
+.kelas1 {
+  border-bottom: 5vh solid rgb(18, 70, 18);
+}
+
+/* kode border "kelas 1" end */
+
+/* kode subjudul "isi 2" start */
+
 .kocak {
   margin-top: 20vh;
   color: rgba(34, 95, 10, 0.932);
   font-size: 3vh;
   background-color: rgb(235, 243, 235);
 }
+
+/* kode subjudul "isi 2 end */
+
+/* subjudul 1 "isi 2" start */
+
 .bawah {
   background-color: rgb(193, 236, 190);
   width: fit-content;
@@ -212,6 +328,16 @@ body {
   padding: 3px 2px;
   margin-left: 10vh;
 }
+
+.weh {
+  color: rgb(2, 80, 2);
+  font-style: italic;
+}
+
+/* subjudul 1 "isi 2" end */
+
+/* judul "isi 2" start */
+
 .teman {
   margin-left: 10vh;
   font-size: 8vh;
@@ -220,24 +346,28 @@ body {
   max-width: 50%;
   font-family: caveat, sans-serif;
 }
-.benda {
-  background-color: white;
-  width: 100vh;
-}
+
+/* tulisan 1 "isi bawah" start */
+
 .isi-bawah {
   margin-left: 10vh;
   font-size: 3vh;
   max-width: 50%;
 }
-.kelas1 {
-  border-bottom: 2px dashed rgb(18, 70, 18);
-}
+
+/* tulisan 1 "isi bawah" end */
+
+/* tulisan "isi tengah" start */
+
 .isi-tengah {
   margin-left: 10vh;
   max-width: 50%;
   margin-top: 10vh;
   margin-bottom: 19vh;
 }
+
+/*  subjudul 2 "isi 2" start*/
+
 .header {
   margin-bottom: 2vh;
   color: rgba(34, 95, 10, 0.932);
@@ -247,6 +377,11 @@ body {
   padding: 3px;
   font-size: 3vh;
 }
+
+/* subjudul 2 "isi 2" end */
+
+/* tulisan 2 "isi 2" start */
+
 .jak {
   font-size: 3vh;
   background-color: rgb(226, 236, 238);
@@ -255,34 +390,92 @@ body {
   padding: 5px;
   border-style: dashed;
 }
+
+/* tulisan 2 "isi 2" end */
+/* tulisan "isi tengah" end */
+
+/*  kode  "isi 3" start */
+
 #id {
   display: flex;
-  padding-left: 10vh;
-  background-color: rgb(18, 70, 18);
-  background-image: radial-gradient(circle at 75% 55%, #255c37 0%, #0e3b24 35%, #072617 75%);
+  padding: 7vh 4vw 30vh 4vw;
+  background-color: rgb(240, 247, 240);
   gap: 15px;
-  height: 100vh;
   box-sizing: border-box;
-  color: white;
-  padding-bottom: 30vh;
+  color: rgb(8, 49, 8);
   flex-direction: column;
-  padding-top: 20vh;
   min-height: 100vh;
 }
+
+/* kode "isi 3" end  */
+
+/* judul "isi 3' start */
+
 .bawahan {
   font-size: 9vh;
   font-family: caveat, sans-serif;
   align-self: center;
   text-align: center;
-}
-.bawa {
-  max-width: 50%;
-}
-.baw {
-  font-size: 5vh;
-}
-.gambar{
-  width: 100px;
-  border: 3px solid  rgb(127, 235, 127);
+  border: 4px solid rgb(8, 49, 8);
+  border-radius: 25px;
+  padding: 0px 8px;
+  justify-content: center;
+  display: flex;
+  background-color: rgb(99, 218, 99);
 }
 
+/* judul "isi 3" end */
+
+/* katalog produk "isi 3" start */
+.bawa {
+  color: rgb(9, 61, 9);
+  font-size: 30px;
+  font-family: poppins, sans-serif;
+  background-color: rgb(99, 218, 99);
+  border: 4px dashed rgb(8, 49, 8);
+  border-radius: 25px ;
+  padding: 1px 3px 1px 3px;
+}
+
+.gambar {
+  width: 150px;
+  margin-top: 2vh;
+  border: 2px solid #8a8d8a;
+  margin: 15px, 0;
+  margin-left: 2vw;
+}
+
+.biwi {
+  justify-content: space-between;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 100%;
+  text-items: flex-start;
+  align-items: flex-start;
+}
+
+.bowo {
+  margin-left: 1vw;
+}
+
+.joko{
+  display: flex;
+  font-size: 30px;
+  background-color: rgb(99, 218, 99);
+  border: 4px dashed rgb(8, 49, 8);
+  padding: 6px 12px 6px 12px; 
+  border-radius: 25px;
+
+}
+
+.ushuca{
+  width: 150px;
+  margin-top: 2vh;
+  border: 2px solid #8a8d8a;
+  margin: 15px, 0;
+  margin-left: 2vw;
+}
+
+/* katalog produk "isi 3" end */

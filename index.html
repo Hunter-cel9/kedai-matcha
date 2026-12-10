@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kedai matcha</title>
     <link rel="stylesheet" href="home.css" />
-    <link rel="stylesheet" href="https://cloudflare.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,22 +14,36 @@
     <script src="https://unpkg.com/feather-icons"></script>
   </head>
   <body>
+    <!-- navbar start -->
+
     <div class="atas">
       <h1 class="bakteri">kedai <span class="virus">Matcha.</span></h1>
-      <input type="search" class="hewan" placeholder="kolom pencarian" />
-      <a href="#" class="pencarian"> <i data-feather="search"></i> </a>
+
+      <div id="penasaran">
+        <input type="search" class="hewan" placeholder="kolom pencarian" />
+        <a href="#" id="pencarian"></a>
+        <a href="" id="we"><i data-feather="search"></i></a>
+      </div>
       <p class="jamur">BELI MATCHA</p>
+
       <div class="kanan">
         <p class="tumbuhan">informasi</p>
         <p class="tumbuhan">cabang</p>
         <p class="tumbuhan">login</p>
       </div>
     </div>
+
+    <!-- navbar end -->
+
+    <!-- isi 1 start-->
+
     <div class="tengah">
       <div class="hutan">Kami ada untuk bisnis anda</div>
       <div class="padang">
-        <span class="awal">JAPAN</span><span class="apa">ESE</span> MATCHA
+        <span class="awal">JAPAN</span><span class="apa">ESE</span>
+        <span class="">MATCHA</span>
       </div>
+
       <div class="divisi">
         Bubuk Matcha Jepang Murni untuk Standar Bisnis Terbaik Hadirkan cita
         rasa autentik Jepang ke dalam setiap sajian menu Anda. Kami menyediakan
@@ -39,16 +52,23 @@
         kebutuhan matcha latte, dessert, hingga minuman kekinian dengan pasokan
         stabil untuk skala retail maupun grosir.
       </div>
+
       <div class="nanya">
-        <div class="animalia">BELI MATCHA</div>
-        <div class="kodok">TEMUKAN MATCHA</div>
+        <div id="animalia">BELI MATCHA</div>
+        <div id="kodok">TEMUKAN MATCHA</div>
       </div>
     </div>
+    <!-- isi 1 end -->
+
+    <!-- isi 2 start -->
+
     <div class="kelas1">
       <div class="kocak">
-        <div class="bawah">tentang Kedai <span class="weh">Matcha.</span></div>
+        <div class="bawah">tentang Kedai <span class="weh">Matcha</span>.</div>
       </div>
+
       <h1 class="teman">Informasi Produk Yang Kami Tawarkan</h1>
+
       <p class="isi-bawah">
         Kami menghadirkan pengalaman matcha Jepang autentik dalam dua pilihan
         utama: minuman matcha siap saji yang diracik segar setiap hari—mulai
@@ -58,6 +78,7 @@
         Latte, hingga Culinary Grade) untuk menemani ritual seduh harian maupun
         kreasi kuliner Anda di rumah.
       </p>
+
       <div class="isi-tengah">
         <div class="header">Moto toko kami</div>
         <div class="jak">
@@ -68,14 +89,27 @@
         </div>
       </div>
     </div>
+    <!-- isi 2 end -->
+
+    <!-- isi 3 start -->
+
     <div id="id">
       <div class="bawahan">Katalog produk minuman kami</div>
-      <img src="latte.jpg" alt="iced matcha latte" class="gambar" />
-      <div class="bawa">
-        Iced Matcha Latte
-        <div>100% pure matcha, creamy</div>
+
+      <div class="biwi">
+        <div class="ori">
+          <div class="bawa">Matcha Latte</div>
+          <img src="latte.jpg" alt="gambar matcha" class="gambar" />
+          <div class="bowo">100% pure matcha, creamy</div>
+        </div>
+        <div class="joko">
+          <div class="oip">Usucha</div>
+          <img src="ushuca.jpg" alt="gambar ushuca" class="ushuca">
+        </div>
       </div>
     </div>
+
+    <!-- isi 3 end -->
     <script>
       feather.replace();
     </script>
